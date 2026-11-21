@@ -480,6 +480,16 @@ a:hover { text-decoration: underline; }
 .community-wordmark { font-family: var(--heading); font-size: 19px; font-weight: 700; color: var(--navy); text-align: center; line-height: 1.2; }
 .community-name { font-family: var(--heading); font-weight: 600; color: var(--forest); }
 .community-role { font-size: 15px; color: var(--ink-m); }
+
+/* Partners page: community-style tiles with a paragraph each */
+.partners-intro { margin-bottom: 32px; }
+.partner-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.partner-card { display: flex; flex-direction: column; gap: 6px; padding: 20px; border: 1px solid var(--rule); border-radius: 8px; background: #fff; }
+.partner-name { font-family: var(--heading); font-size: 20px; font-weight: 600; color: var(--forest); margin: 4px 0 0; }
+.partner-name a { color: inherit; }
+.partner-org { margin: 0; font-weight: 600; color: var(--navy); }
+.partner-body { font-size: 16px; }
+.partner-body p { margin: 0; }
 @media (max-width: 1024px) {
   .founder-cols { grid-template-columns: 1fr 1fr; }
   .founder-cols .about-content { grid-column: 1 / -1; padding-right: 0; }

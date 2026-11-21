@@ -21,7 +21,7 @@
       <div class="footer-col">
         <div class="footer-col-title">Company</div>
         <ul class="footer-links">
-          {{- range slice "/about" "/approach" "/work" "/insights" "/company" "/governance" "/privacy" "/accessibility" "/about-this-site" }}
+          {{- range slice "/about" "/approach" "/work" "/insights" "/partners" "/company" "/governance" "/privacy" "/accessibility" "/about-this-site" }}
           {{- with site.GetPage . }}
           <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
           {{- end }}
