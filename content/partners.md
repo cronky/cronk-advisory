@@ -12,15 +12,19 @@ groups:
     partners:
       - name: "Empowered2"
         url: "https://empowered2.co.uk/"
+        # Wordmark cropped from the Empowered2 site (owner supplied, November 2026); white on a dark tile
+        logo: "/images/logos/empowered2.webp"
+        logo_on_dark: true
         relationship: "Delivery partner"
-        # TODO: Empowered2 logo, and permission to use it
         body: "Empowered2 is Jon Gibbard's leadership practice: performance coaching, interim leadership and leadership development programmes. Together we co-chair workshops and working groups for [Environment Analyst](https://environment-analyst.com/)."
       - name: "Andy Hickman"
-        org: "Start Up CTO South West"   # TODO: confirm this is how Andy describes his practice
+        org: "Andy Hickman Advisory"
         url: "https://www.andy-hickman.co.uk/"
+        # Logo owner supplied, November 2026. Andy has asked to be listed.
+        logo: "/images/logos/andy-hickman-advisory.webp"
         relationship: "Delivery partner"
-        # Andy has asked to be listed (owner, November 2026). TODO: his description, in his words
-        body: "[COPY: what Andy brings to engagements, in his words]"
+        # Drawn from andy-hickman.co.uk. TODO: Andy to approve the wording
+        body: "Andy is a Bristol-based technology leader with 25 years as a CTO, managing director and consultancy director. He offers digital and AI strategy, hands-on technology work, fractional and interim CTO services, cybersecurity and risk, and board advisory."
   - heading: "Media and community partners"
     partners:
       - name: "Business Architecture Forum"
