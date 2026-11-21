@@ -31,7 +31,7 @@ groups:
         url: "https://tcbaf.org/"
         logo: "/images/logos/business-architecture-forum.webp"
         logo_on_dark: true
-        relationship: "Media partner"
+        relationship: "Media and community partner"
         # Drawn from the About page and the 2026 Summit keynote entry in data/experience.yaml
         body: "Oliver advises the Business Architecture Forum and speaks at its annual Business Architecture Summit, including the keynote at Converge 2026."
       - name: "Architect Tomorrow"
@@ -43,7 +43,7 @@ groups:
       - name: "Green Web Foundation"
         url: "https://www.thegreenwebfoundation.org/"
         logo: "/images/logos/green-web-foundation.webp"
-        relationship: "Community partner"
+        relationship: "Open source and community partner"
         # TODO: confirm with the Green Web Foundation that they are happy to be listed as a partner.
         # Drawn from /articles/dist-workshop-greenio-london/ and /services/sustainable-technology/.
         body: "The Green Web Foundation stewards the open-source [Digital Impacts Schema and Taxonomy (DIST)](https://dist.greenweb.org), which Oliver helped create. Our [sustainable technology](/services/sustainable-technology/) work draws on it."
