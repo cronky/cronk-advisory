@@ -40,4 +40,11 @@ groups:
         logo_fill: true
         relationship: "Media and community partner"
         body: "The global community and podcast Oliver founded in 2019. Cronk Advisory supports it through Oliver's time, and it remains independent."
+      - name: "Green Web Foundation"
+        url: "https://www.thegreenwebfoundation.org/"
+        logo: "/images/logos/green-web-foundation.webp"
+        relationship: "Community partner"
+        # TODO: confirm with the Green Web Foundation that they are happy to be listed as a partner.
+        # Drawn from /articles/dist-workshop-greenio-london/ and /services/sustainable-technology/.
+        body: "The Green Web Foundation stewards the open-source [Digital Impacts Schema and Taxonomy (DIST)](https://dist.greenweb.org), which Oliver helped create. Our [sustainable technology](/services/sustainable-technology/) work draws on it."
 ---

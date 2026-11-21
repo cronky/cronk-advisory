@@ -8,7 +8,7 @@ company:
   label: "The company"
   heading: "Cronk Advisory"
   lead: "Cronk Advisory is a technology leadership and architecture consultancy. We work with business and sustainability leaders, partners and delivery teams to balance business performance, efficiency and holistic sustainability: people, planet and profitability."
-  body: "Rather than helping tactically with single point issues, we look at the bigger, interconnected picture and ask the difficult yet constructive questions. Read more about [our approach](/approach/).\n\nOliver Cronk founded Cronk Advisory Ltd in late March 2026. A network of specialists and partners joins engagements where needed.\n\nThe company is registered in England and Wales. Its registration details, directors and registered office are on the [company information](/company/) page."
+  body: "Rather than helping tactically with single point issues, we look at the bigger, interconnected picture and ask the difficult yet constructive questions. Read more about [our approach](/approach/).\n\nOliver Cronk founded Cronk Advisory Ltd in late March 2026. A network of specialists and [partners](/partners/) joins engagements where needed.\n\nThe company is registered in England and Wales. Its registration details, directors and registered office are on the [company information](/company/) page."
   location: "Based in Newbury, Berkshire. Working across the UK and internationally."
 
 # 2. The founder (layouts/_default/about.html). LinkedIn comes from linkedin in hugo.toml.
