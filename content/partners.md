@@ -13,13 +13,13 @@ groups:
       - name: "Empowered2"
         url: "https://empowered2.co.uk/"
         relationship: "Delivery partner"
-        # TODO: Jon's surname; logo and permission to use it
-        body: "We co-chair workshops and working groups for [Environment Analyst](https://environment-analyst.com/) with Empowered2. [COPY: Jon's full name] brings leadership and sustainability expertise."
+        # TODO: Empowered2 logo, and permission to use it
+        body: "Empowered2 is Jon Gibbard's leadership practice: performance coaching, interim leadership and leadership development programmes. Together we co-chair workshops and working groups for [Environment Analyst](https://environment-analyst.com/)."
       - name: "Andy Hickman"
         org: "Start Up CTO South West"   # TODO: confirm this is how Andy describes his practice
         url: "https://www.andy-hickman.co.uk/"
         relationship: "Delivery partner"
-        # TODO: Andy's own description of what he offers, and his approval of the wording
+        # Andy has asked to be listed (owner, November 2026). TODO: his description, in his words
         body: "[COPY: what Andy brings to engagements, in his words]"
   - heading: "Media and community partners"
     partners:
