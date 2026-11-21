@@ -482,7 +482,8 @@ a:hover { text-decoration: underline; }
 .community-role { font-size: 15px; color: var(--ink-m); }
 
 /* Partners page: community-style tiles with a paragraph each */
-.partners-intro { margin-bottom: 32px; }
+.partner-group-heading { font-family: var(--heading); font-size: 24px; color: var(--navy); margin: 0 0 20px; }
+.partner-grid + .partner-group-heading { margin-top: 48px; }
 .partner-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
 .partner-card { display: flex; flex-direction: column; gap: 6px; padding: 20px; border: 1px solid var(--rule); border-radius: 8px; background: #fff; }
 .partner-name { font-family: var(--heading); font-size: 20px; font-weight: 600; color: var(--forest); margin: 4px 0 0; }

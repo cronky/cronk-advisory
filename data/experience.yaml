@@ -236,7 +236,7 @@ entries:
     featured: true
     feed_slug: 2026-baf-summit-keynote
     era: cronk-advisory
-    client: { display: named, name: "Business Architecture Forum", link_permitted: false, logo_permitted: false }
+    client: { display: named, name: "Business Architecture Forum", url: "https://tcbaf.org/", link_permitted: true, logo: "/images/logos/business-architecture-forum.webp", logo_permitted: true, logo_on_dark: true }
     photo:
       src: "/images/photos/speaking/ai-efficiency-fallacy-stack.webp"
       alt: "Diagram from the talk: a capability stack with technology-led layers (infrastructure, data, information, knowledge) below a judgement line and human capabilities (judgement, empathy, wisdom, accountability, trusted relationships) above it, each band paired with risk and governance needs from controls to assurance. After Ackoff (1989) and Zeleny (1987)."

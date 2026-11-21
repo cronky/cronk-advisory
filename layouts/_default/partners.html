@@ -2,17 +2,17 @@
 {{ partial "page-header.html" . }}
 <section class="section section-cream page-section">
   <div class="section-inner">
-    {{ with .Params.intro }}<div class="prose partners-intro">{{ . | markdownify }}</div>{{ end }}
-    {{ with .Params.partners }}
+    {{ range .Params.groups }}
+    <h2 class="partner-group-heading">{{ .heading }}</h2>
     <ul class="partner-grid">
-      {{ range . }}
+      {{ range .partners }}
       <li class="partner-card">
         <div class="community-logo{{ if .logo_on_dark }} community-logo-dark{{ end }}{{ if .logo_fill }} community-logo-fill{{ end }}">
           {{- with .logo }}<img src="{{ . }}" alt="" loading="lazy">{{ else }}<span class="community-wordmark">{{ .name }}</span>{{ end -}}
         </div>
-        <h2 class="partner-name">
+        <h3 class="partner-name">
           {{- if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} ↗</a>{{ else }}{{ .name }}{{ end -}}
-        </h2>
+        </h3>
         {{ with .org }}<p class="partner-org">{{ . }}</p>{{ end }}
         {{ with .relationship }}<p class="community-role">{{ . }}</p>{{ end }}
         {{ with .body }}<div class="partner-body">{{ . | markdownify }}</div>{{ end }}
